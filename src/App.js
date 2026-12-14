@@ -51,6 +51,7 @@ import ClientProtection from "./pages/trading/ClientProtection";
 // import OrderExecution from "./pages/trading/OrderExecution";
 
 import Partners from "./pages/partners/Partners";
+import AdvertisementModal from "./components/common/AdvertisementModal";
 
 function App() {
   return (
@@ -257,6 +258,8 @@ function App() {
           <Route exact component={NotFound} />
         </Switch>
       </ScrollToTop>
+
+      <AdvertisementModal />
     </Router>
   );
 }

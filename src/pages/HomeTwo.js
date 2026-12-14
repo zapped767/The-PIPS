@@ -1,4 +1,4 @@
-import { Fragment, useState } from "react";
+import { Fragment, useState, useEffect } from "react";
 
 import PipsIntro from "../components/common/PipsIntro";
 
@@ -21,7 +21,15 @@ const HomeTwo = () => {
      INTRO
      TRUE = SHOW INTRO EVERY TIME HOME PAGE LOADS / REFRESHES
   ========================================================= */
-  const [showIntro, setShowIntro] = useState(true);
+const [showIntro, setShowIntro] = useState(() => {
+  return sessionStorage.getItem("pips_intro_played") !== "true";
+});
+
+useEffect(() => {
+  if (showIntro) {
+    sessionStorage.setItem("pips_intro_played", "true");
+  }
+}, [showIntro]);
 
   /* =========================================================
      AFTER INTRO FINISH

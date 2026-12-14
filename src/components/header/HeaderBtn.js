@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "react-router-dom";
+
 import { IoIosMenu } from "react-icons/io";
 
 const HeaderBtn = () => {
@@ -25,14 +25,14 @@ const HeaderBtn = () => {
       <ul className="accounts d-none d-lg-flex">
 
         {/* LOGIN */}
-        <li>
-          <Link
-            className="header-login-btn"
-            to={process.env.PUBLIC_URL + "/login"}
-          >
-            Login
-          </Link>
-        </li>
+<li>
+  <a
+    className="header-login-btn"
+    href="https://portal.thepips.com/login"
+  >
+    Login
+  </a>
+</li>
 
 {/* REGISTER */}
 <li>

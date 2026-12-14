@@ -88,9 +88,9 @@ const Contact = () => {
                       </div>
                       <h4>Our Office</h4>
                       <p>
-                        Cannon Bridge House, 
+                        10 MANOEL STREET, PO BOX 161, 
                         <br />
-                        25 Dowgate Hill, London, EC4R 2YA
+                       CASTRIES, ST. LUCIA
                       </p>
                     </div>
                   </div>

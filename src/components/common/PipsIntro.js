@@ -11,7 +11,7 @@ const PipsIntro = ({ onFinish }) => {
     if (!video) return;
 
     /* Slightly slower premium playback */
-    video.playbackRate = 0.9;
+   video.playbackRate = 1.5;
 
     const playVideo = async () => {
       try {
@@ -31,7 +31,7 @@ const PipsIntro = ({ onFinish }) => {
 
     setTimeout(() => {
       onFinish();
-    }, 1200);
+   }, 600);
   };
 
   return (
@@ -63,8 +63,8 @@ const PipsIntro = ({ onFinish }) => {
           opacity: 1;
 
           transition:
-            opacity 1.2s cubic-bezier(0.22, 1, 0.36, 1),
-            visibility 1.2s ease;
+          opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+visibility 0.6s ease;
         }
 
 

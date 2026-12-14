@@ -1,0 +1,82 @@
+.pips-scroll-ad-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999998;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 52px 16px 16px;
+  background: rgba(0, 8, 22, 0.76);
+  -webkit-backdrop-filter: blur(7px);
+  backdrop-filter: blur(7px);
+  box-sizing: border-box;
+  animation: pipsScrollAdFade 220ms ease both;
+}
+
+.pips-scroll-ad-modal {
+  position: relative;
+  width: fit-content;
+  max-width: min(440px, 100%);
+  animation: pipsScrollAdEnter 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.pips-scroll-ad-image {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 68px);
+  max-height: calc(100dvh - 68px);
+  object-fit: contain;
+  border-radius: 14px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+}
+
+.pips-scroll-ad-close {
+  position: absolute;
+  top: -42px;
+  right: 0;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  background: #012d65;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.pips-scroll-ad-close:hover {
+  background: #035391;
+  transform: rotate(90deg);
+}
+
+.pips-scroll-ad-close:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+
+@keyframes pipsScrollAdFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pipsScrollAdEnter {
+  from { opacity: 0; transform: translateY(18px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pips-scroll-ad-overlay,
+  .pips-scroll-ad-modal {
+    animation: none;
+  }
+
+  .pips-scroll-ad-close {
+    transition: none;
+  }
+}
